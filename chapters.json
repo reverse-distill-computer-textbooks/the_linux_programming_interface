@@ -1,0 +1,352 @@
+[
+  {
+    "title": "1. History and Standards",
+    "file": "chapters/ch-01.md",
+    "part": "1–19 · Foundations and files"
+  },
+  {
+    "title": "2. Fundamental Concepts",
+    "file": "chapters/ch-02.md",
+    "part": "1–19 · Foundations and files"
+  },
+  {
+    "title": "3. System Programming Concepts",
+    "file": "chapters/ch-03.md",
+    "part": "1–19 · Foundations and files"
+  },
+  {
+    "title": "4. File I/O: The Universal I/O Model",
+    "file": "chapters/ch-04.md",
+    "part": "1–19 · Foundations and files"
+  },
+  {
+    "title": "5. File I/O: Further Details",
+    "file": "chapters/ch-05.md",
+    "part": "1–19 · Foundations and files"
+  },
+  {
+    "title": "6. Processes",
+    "file": "chapters/ch-06.md",
+    "part": "1–19 · Foundations and files"
+  },
+  {
+    "title": "7. Memory Allocation",
+    "file": "chapters/ch-07.md",
+    "part": "1–19 · Foundations and files"
+  },
+  {
+    "title": "8. Users and Groups",
+    "file": "chapters/ch-08.md",
+    "part": "1–19 · Foundations and files"
+  },
+  {
+    "title": "9. Process Credentials",
+    "file": "chapters/ch-09.md",
+    "part": "1–19 · Foundations and files"
+  },
+  {
+    "title": "10. Time",
+    "file": "chapters/ch-10.md",
+    "part": "1–19 · Foundations and files"
+  },
+  {
+    "title": "11. System Limits and Options",
+    "file": "chapters/ch-11.md",
+    "part": "1–19 · Foundations and files"
+  },
+  {
+    "title": "12. System and Process Information",
+    "file": "chapters/ch-12.md",
+    "part": "1–19 · Foundations and files"
+  },
+  {
+    "title": "13. File I/O Buffering",
+    "file": "chapters/ch-13.md",
+    "part": "1–19 · Foundations and files"
+  },
+  {
+    "title": "14. File Systems",
+    "file": "chapters/ch-14.md",
+    "part": "1–19 · Foundations and files"
+  },
+  {
+    "title": "15. File Attributes",
+    "file": "chapters/ch-15.md",
+    "part": "1–19 · Foundations and files"
+  },
+  {
+    "title": "16. Extended Attributes",
+    "file": "chapters/ch-16.md",
+    "part": "1–19 · Foundations and files"
+  },
+  {
+    "title": "17. Access Control Lists",
+    "file": "chapters/ch-17.md",
+    "part": "1–19 · Foundations and files"
+  },
+  {
+    "title": "18. Directories and Links",
+    "file": "chapters/ch-18.md",
+    "part": "1–19 · Foundations and files"
+  },
+  {
+    "title": "19. Monitoring File Events",
+    "file": "chapters/ch-19.md",
+    "part": "1–19 · Foundations and files"
+  },
+  {
+    "title": "20. Signals: fundamental concepts",
+    "file": "chapters/ch-20.md",
+    "part": "20–42 · Signals, processes, and threads"
+  },
+  {
+    "title": "21. Signals: signal handlers",
+    "file": "chapters/ch-21.md",
+    "part": "20–42 · Signals, processes, and threads"
+  },
+  {
+    "title": "22. Signals: advanced features",
+    "file": "chapters/ch-22.md",
+    "part": "20–42 · Signals, processes, and threads"
+  },
+  {
+    "title": "23. Timers and sleeping",
+    "file": "chapters/ch-23.md",
+    "part": "20–42 · Signals, processes, and threads"
+  },
+  {
+    "title": "24. Process creation",
+    "file": "chapters/ch-24.md",
+    "part": "20–42 · Signals, processes, and threads"
+  },
+  {
+    "title": "25. Process termination",
+    "file": "chapters/ch-25.md",
+    "part": "20–42 · Signals, processes, and threads"
+  },
+  {
+    "title": "26. Monitoring child processes",
+    "file": "chapters/ch-26.md",
+    "part": "20–42 · Signals, processes, and threads"
+  },
+  {
+    "title": "27. Program execution",
+    "file": "chapters/ch-27.md",
+    "part": "20–42 · Signals, processes, and threads"
+  },
+  {
+    "title": "28. Process creation and program execution in more detail",
+    "file": "chapters/ch-28.md",
+    "part": "20–42 · Signals, processes, and threads"
+  },
+  {
+    "title": "29. Threads: introduction",
+    "file": "chapters/ch-29.md",
+    "part": "20–42 · Signals, processes, and threads"
+  },
+  {
+    "title": "30. Threads: thread synchronization",
+    "file": "chapters/ch-30.md",
+    "part": "20–42 · Signals, processes, and threads"
+  },
+  {
+    "title": "31. Threads: thread safety and per-thread storage",
+    "file": "chapters/ch-31.md",
+    "part": "20–42 · Signals, processes, and threads"
+  },
+  {
+    "title": "32. Threads: cancellation",
+    "file": "chapters/ch-32.md",
+    "part": "20–42 · Signals, processes, and threads"
+  },
+  {
+    "title": "33. Threads: further details",
+    "file": "chapters/ch-33.md",
+    "part": "20–42 · Signals, processes, and threads"
+  },
+  {
+    "title": "34. Process groups, sessions, and job control",
+    "file": "chapters/ch-34.md",
+    "part": "20–42 · Signals, processes, and threads"
+  },
+  {
+    "title": "35. Process priorities and scheduling",
+    "file": "chapters/ch-35.md",
+    "part": "20–42 · Signals, processes, and threads"
+  },
+  {
+    "title": "36. Process resources",
+    "file": "chapters/ch-36.md",
+    "part": "20–42 · Signals, processes, and threads"
+  },
+  {
+    "title": "37. Daemons",
+    "file": "chapters/ch-37.md",
+    "part": "20–42 · Signals, processes, and threads"
+  },
+  {
+    "title": "38. Writing secure privileged programs",
+    "file": "chapters/ch-38.md",
+    "part": "20–42 · Signals, processes, and threads"
+  },
+  {
+    "title": "39. Capabilities",
+    "file": "chapters/ch-39.md",
+    "part": "20–42 · Signals, processes, and threads"
+  },
+  {
+    "title": "40. Login accounting",
+    "file": "chapters/ch-40.md",
+    "part": "20–42 · Signals, processes, and threads"
+  },
+  {
+    "title": "41. Fundamentals of shared libraries",
+    "file": "chapters/ch-41.md",
+    "part": "20–42 · Signals, processes, and threads"
+  },
+  {
+    "title": "42. Advanced features of shared libraries",
+    "file": "chapters/ch-42.md",
+    "part": "20–42 · Signals, processes, and threads"
+  },
+  {
+    "title": "43. Interprocess Communication Overview",
+    "file": "chapters/ch-43.md",
+    "part": "43–55 · IPC and memory"
+  },
+  {
+    "title": "44. Pipes and FIFOs",
+    "file": "chapters/ch-44.md",
+    "part": "43–55 · IPC and memory"
+  },
+  {
+    "title": "45. Introduction to System V IPC",
+    "file": "chapters/ch-45.md",
+    "part": "43–55 · IPC and memory"
+  },
+  {
+    "title": "46. System V Message Queues",
+    "file": "chapters/ch-46.md",
+    "part": "43–55 · IPC and memory"
+  },
+  {
+    "title": "47. System V Semaphores",
+    "file": "chapters/ch-47.md",
+    "part": "43–55 · IPC and memory"
+  },
+  {
+    "title": "48. System V Shared Memory",
+    "file": "chapters/ch-48.md",
+    "part": "43–55 · IPC and memory"
+  },
+  {
+    "title": "49. Memory Mappings",
+    "file": "chapters/ch-49.md",
+    "part": "43–55 · IPC and memory"
+  },
+  {
+    "title": "50. Virtual Memory Operations",
+    "file": "chapters/ch-50.md",
+    "part": "43–55 · IPC and memory"
+  },
+  {
+    "title": "51. Introduction to POSIX IPC",
+    "file": "chapters/ch-51.md",
+    "part": "43–55 · IPC and memory"
+  },
+  {
+    "title": "52. POSIX Message Queues",
+    "file": "chapters/ch-52.md",
+    "part": "43–55 · IPC and memory"
+  },
+  {
+    "title": "53. POSIX Semaphores",
+    "file": "chapters/ch-53.md",
+    "part": "43–55 · IPC and memory"
+  },
+  {
+    "title": "54. POSIX Shared Memory",
+    "file": "chapters/ch-54.md",
+    "part": "43–55 · IPC and memory"
+  },
+  {
+    "title": "55. File Locking",
+    "file": "chapters/ch-55.md",
+    "part": "43–55 · IPC and memory"
+  },
+  {
+    "title": "Chapter 56: Sockets: introduction",
+    "file": "chapters/ch-56.md",
+    "part": "56–64 · Sockets, terminals, and readiness"
+  },
+  {
+    "title": "Chapter 57: Sockets: UNIX domain",
+    "file": "chapters/ch-57.md",
+    "part": "56–64 · Sockets, terminals, and readiness"
+  },
+  {
+    "title": "Chapter 58: Sockets: TCP/IP fundamentals",
+    "file": "chapters/ch-58.md",
+    "part": "56–64 · Sockets, terminals, and readiness"
+  },
+  {
+    "title": "Chapter 59: Sockets: internet domains",
+    "file": "chapters/ch-59.md",
+    "part": "56–64 · Sockets, terminals, and readiness"
+  },
+  {
+    "title": "Chapter 60: Sockets: server design",
+    "file": "chapters/ch-60.md",
+    "part": "56–64 · Sockets, terminals, and readiness"
+  },
+  {
+    "title": "Chapter 61: Sockets: advanced topics",
+    "file": "chapters/ch-61.md",
+    "part": "56–64 · Sockets, terminals, and readiness"
+  },
+  {
+    "title": "Chapter 62: Terminals",
+    "file": "chapters/ch-62.md",
+    "part": "56–64 · Sockets, terminals, and readiness"
+  },
+  {
+    "title": "Chapter 63: Alternative I/O models",
+    "file": "chapters/ch-63.md",
+    "part": "56–64 · Sockets, terminals, and readiness"
+  },
+  {
+    "title": "Chapter 64: Pseudoterminals",
+    "file": "chapters/ch-64.md",
+    "part": "56–64 · Sockets, terminals, and readiness"
+  },
+  {
+    "title": "Appendix A: Tracing system calls",
+    "file": "chapters/app-a.md",
+    "part": "Appendices"
+  },
+  {
+    "title": "Appendix B: Parsing command-line options",
+    "file": "chapters/app-b.md",
+    "part": "Appendices"
+  },
+  {
+    "title": "Appendix C: Casting the null pointer",
+    "file": "chapters/app-c.md",
+    "part": "Appendices"
+  },
+  {
+    "title": "Appendix D: Kernel configuration",
+    "file": "chapters/app-d.md",
+    "part": "Appendices"
+  },
+  {
+    "title": "Appendix E: Finding reliable Linux interface references",
+    "file": "chapters/app-e.md",
+    "part": "Appendices"
+  },
+  {
+    "title": "Appendix F: Original exercise guidance",
+    "file": "chapters/app-f.md",
+    "part": "Appendices"
+  }
+]

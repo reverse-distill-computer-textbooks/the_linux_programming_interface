@@ -1,0 +1,78 @@
+[
+  {
+    "title": "1. History and Standards",
+    "file": "chapters/ch-01.md"
+  },
+  {
+    "title": "2. Fundamental Concepts",
+    "file": "chapters/ch-02.md"
+  },
+  {
+    "title": "3. System Programming Concepts",
+    "file": "chapters/ch-03.md"
+  },
+  {
+    "title": "4. File I/O: The Universal I/O Model",
+    "file": "chapters/ch-04.md"
+  },
+  {
+    "title": "5. File I/O: Further Details",
+    "file": "chapters/ch-05.md"
+  },
+  {
+    "title": "6. Processes",
+    "file": "chapters/ch-06.md"
+  },
+  {
+    "title": "7. Memory Allocation",
+    "file": "chapters/ch-07.md"
+  },
+  {
+    "title": "8. Users and Groups",
+    "file": "chapters/ch-08.md"
+  },
+  {
+    "title": "9. Process Credentials",
+    "file": "chapters/ch-09.md"
+  },
+  {
+    "title": "10. Time",
+    "file": "chapters/ch-10.md"
+  },
+  {
+    "title": "11. System Limits and Options",
+    "file": "chapters/ch-11.md"
+  },
+  {
+    "title": "12. System and Process Information",
+    "file": "chapters/ch-12.md"
+  },
+  {
+    "title": "13. File I/O Buffering",
+    "file": "chapters/ch-13.md"
+  },
+  {
+    "title": "14. File Systems",
+    "file": "chapters/ch-14.md"
+  },
+  {
+    "title": "15. File Attributes",
+    "file": "chapters/ch-15.md"
+  },
+  {
+    "title": "16. Extended Attributes",
+    "file": "chapters/ch-16.md"
+  },
+  {
+    "title": "17. Access Control Lists",
+    "file": "chapters/ch-17.md"
+  },
+  {
+    "title": "18. Directories and Links",
+    "file": "chapters/ch-18.md"
+  },
+  {
+    "title": "19. Monitoring File Events",
+    "file": "chapters/ch-19.md"
+  }
+]

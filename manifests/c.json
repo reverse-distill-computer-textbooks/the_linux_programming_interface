@@ -1,0 +1,54 @@
+[
+  {
+    "title": "43. Interprocess Communication Overview",
+    "file": "chapters/ch-43.md"
+  },
+  {
+    "title": "44. Pipes and FIFOs",
+    "file": "chapters/ch-44.md"
+  },
+  {
+    "title": "45. Introduction to System V IPC",
+    "file": "chapters/ch-45.md"
+  },
+  {
+    "title": "46. System V Message Queues",
+    "file": "chapters/ch-46.md"
+  },
+  {
+    "title": "47. System V Semaphores",
+    "file": "chapters/ch-47.md"
+  },
+  {
+    "title": "48. System V Shared Memory",
+    "file": "chapters/ch-48.md"
+  },
+  {
+    "title": "49. Memory Mappings",
+    "file": "chapters/ch-49.md"
+  },
+  {
+    "title": "50. Virtual Memory Operations",
+    "file": "chapters/ch-50.md"
+  },
+  {
+    "title": "51. Introduction to POSIX IPC",
+    "file": "chapters/ch-51.md"
+  },
+  {
+    "title": "52. POSIX Message Queues",
+    "file": "chapters/ch-52.md"
+  },
+  {
+    "title": "53. POSIX Semaphores",
+    "file": "chapters/ch-53.md"
+  },
+  {
+    "title": "54. POSIX Shared Memory",
+    "file": "chapters/ch-54.md"
+  },
+  {
+    "title": "55. File Locking",
+    "file": "chapters/ch-55.md"
+  }
+]

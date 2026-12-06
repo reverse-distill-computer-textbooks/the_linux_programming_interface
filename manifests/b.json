@@ -1,0 +1,94 @@
+[
+  {
+    "title": "20. Signals: fundamental concepts",
+    "file": "chapters/ch-20.md"
+  },
+  {
+    "title": "21. Signals: signal handlers",
+    "file": "chapters/ch-21.md"
+  },
+  {
+    "title": "22. Signals: advanced features",
+    "file": "chapters/ch-22.md"
+  },
+  {
+    "title": "23. Timers and sleeping",
+    "file": "chapters/ch-23.md"
+  },
+  {
+    "title": "24. Process creation",
+    "file": "chapters/ch-24.md"
+  },
+  {
+    "title": "25. Process termination",
+    "file": "chapters/ch-25.md"
+  },
+  {
+    "title": "26. Monitoring child processes",
+    "file": "chapters/ch-26.md"
+  },
+  {
+    "title": "27. Program execution",
+    "file": "chapters/ch-27.md"
+  },
+  {
+    "title": "28. Process creation and program execution in more detail",
+    "file": "chapters/ch-28.md"
+  },
+  {
+    "title": "29. Threads: introduction",
+    "file": "chapters/ch-29.md"
+  },
+  {
+    "title": "30. Threads: thread synchronization",
+    "file": "chapters/ch-30.md"
+  },
+  {
+    "title": "31. Threads: thread safety and per-thread storage",
+    "file": "chapters/ch-31.md"
+  },
+  {
+    "title": "32. Threads: cancellation",
+    "file": "chapters/ch-32.md"
+  },
+  {
+    "title": "33. Threads: further details",
+    "file": "chapters/ch-33.md"
+  },
+  {
+    "title": "34. Process groups, sessions, and job control",
+    "file": "chapters/ch-34.md"
+  },
+  {
+    "title": "35. Process priorities and scheduling",
+    "file": "chapters/ch-35.md"
+  },
+  {
+    "title": "36. Process resources",
+    "file": "chapters/ch-36.md"
+  },
+  {
+    "title": "37. Daemons",
+    "file": "chapters/ch-37.md"
+  },
+  {
+    "title": "38. Writing secure privileged programs",
+    "file": "chapters/ch-38.md"
+  },
+  {
+    "title": "39. Capabilities",
+    "file": "chapters/ch-39.md"
+  },
+  {
+    "title": "40. Login accounting",
+    "file": "chapters/ch-40.md"
+  },
+  {
+    "title": "41. Fundamentals of shared libraries",
+    "file": "chapters/ch-41.md"
+  },
+  {
+    "title": "42. Advanced features of shared libraries",
+    "file": "chapters/ch-42.md"
+  }
+]

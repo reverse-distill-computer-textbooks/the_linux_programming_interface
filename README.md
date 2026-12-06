@@ -1,2 +1,84 @@
-# the_linux_programming_interface
-Original study guide and tested Python and Rust labs for Michael Kerrisk’s The Linux Programming Interface.
+# The Linux Programming Interface: study guide
+
+Independent companion to Michael Kerrisk, *The Linux Programming Interface*, No Starch Press, October 2010 (ISBN 978-1-59327-220-3). The [author's detailed contents](https://www.man7.org/tlpi/toc-detailed.html) supplies the reading order. Consult the [author's updates](https://www.man7.org/tlpi/) and local manual pages when making decisions about a modern system.
+
+## Read and run
+
+Run `python3 -m http.server 8000` in this repository and open [the searchable reader](http://localhost:8000/). The reader loads pinned Markdown/security/highlighting libraries from CDNs. You can also read the Markdown directly below with no reader dependencies.
+
+Four paired Python/Rust labs cover [files and offsets](labs/a/README.md), [standard signal coalescing](labs/b/README.md), [IPC framing and mapping visibility](labs/c/README.md), and [bounded stream framing](labs/d/README.md). See the individual READMEs for commands and model limits. On Linux, run `sh labs/check.sh` to check the complete suite. A separate [native C experiment](labs/native/README.md) checks Linux pipe events and EOF under epoll. Synthetic models teach invariants, not full kernel behavior.
+
+These are original study notes, examples, and questions; they do not reproduce the book's figures, code, or exercise solutions. The repository license applies only to this companion.
+
+## Chapters and appendices
+
+- [1. History and Standards](chapters/ch-01.md)
+- [2. Fundamental Concepts](chapters/ch-02.md)
+- [3. System Programming Concepts](chapters/ch-03.md)
+- [4. File I/O: The Universal I/O Model](chapters/ch-04.md)
+- [5. File I/O: Further Details](chapters/ch-05.md)
+- [6. Processes](chapters/ch-06.md)
+- [7. Memory Allocation](chapters/ch-07.md)
+- [8. Users and Groups](chapters/ch-08.md)
+- [9. Process Credentials](chapters/ch-09.md)
+- [10. Time](chapters/ch-10.md)
+- [11. System Limits and Options](chapters/ch-11.md)
+- [12. System and Process Information](chapters/ch-12.md)
+- [13. File I/O Buffering](chapters/ch-13.md)
+- [14. File Systems](chapters/ch-14.md)
+- [15. File Attributes](chapters/ch-15.md)
+- [16. Extended Attributes](chapters/ch-16.md)
+- [17. Access Control Lists](chapters/ch-17.md)
+- [18. Directories and Links](chapters/ch-18.md)
+- [19. Monitoring File Events](chapters/ch-19.md)
+- [20. Signals: fundamental concepts](chapters/ch-20.md)
+- [21. Signals: signal handlers](chapters/ch-21.md)
+- [22. Signals: advanced features](chapters/ch-22.md)
+- [23. Timers and sleeping](chapters/ch-23.md)
+- [24. Process creation](chapters/ch-24.md)
+- [25. Process termination](chapters/ch-25.md)
+- [26. Monitoring child processes](chapters/ch-26.md)
+- [27. Program execution](chapters/ch-27.md)
+- [28. Process creation and program execution in more detail](chapters/ch-28.md)
+- [29. Threads: introduction](chapters/ch-29.md)
+- [30. Threads: thread synchronization](chapters/ch-30.md)
+- [31. Threads: thread safety and per-thread storage](chapters/ch-31.md)
+- [32. Threads: cancellation](chapters/ch-32.md)
+- [33. Threads: further details](chapters/ch-33.md)
+- [34. Process groups, sessions, and job control](chapters/ch-34.md)
+- [35. Process priorities and scheduling](chapters/ch-35.md)
+- [36. Process resources](chapters/ch-36.md)
+- [37. Daemons](chapters/ch-37.md)
+- [38. Writing secure privileged programs](chapters/ch-38.md)
+- [39. Capabilities](chapters/ch-39.md)
+- [40. Login accounting](chapters/ch-40.md)
+- [41. Fundamentals of shared libraries](chapters/ch-41.md)
+- [42. Advanced features of shared libraries](chapters/ch-42.md)
+- [43. Interprocess Communication Overview](chapters/ch-43.md)
+- [44. Pipes and FIFOs](chapters/ch-44.md)
+- [45. Introduction to System V IPC](chapters/ch-45.md)
+- [46. System V Message Queues](chapters/ch-46.md)
+- [47. System V Semaphores](chapters/ch-47.md)
+- [48. System V Shared Memory](chapters/ch-48.md)
+- [49. Memory Mappings](chapters/ch-49.md)
+- [50. Virtual Memory Operations](chapters/ch-50.md)
+- [51. Introduction to POSIX IPC](chapters/ch-51.md)
+- [52. POSIX Message Queues](chapters/ch-52.md)
+- [53. POSIX Semaphores](chapters/ch-53.md)
+- [54. POSIX Shared Memory](chapters/ch-54.md)
+- [55. File Locking](chapters/ch-55.md)
+- [Chapter 56: Sockets: introduction](chapters/ch-56.md)
+- [Chapter 57: Sockets: UNIX domain](chapters/ch-57.md)
+- [Chapter 58: Sockets: TCP/IP fundamentals](chapters/ch-58.md)
+- [Chapter 59: Sockets: internet domains](chapters/ch-59.md)
+- [Chapter 60: Sockets: server design](chapters/ch-60.md)
+- [Chapter 61: Sockets: advanced topics](chapters/ch-61.md)
+- [Chapter 62: Terminals](chapters/ch-62.md)
+- [Chapter 63: Alternative I/O models](chapters/ch-63.md)
+- [Chapter 64: Pseudoterminals](chapters/ch-64.md)
+- [Appendix A: Tracing system calls](chapters/app-a.md)
+- [Appendix B: Parsing command-line options](chapters/app-b.md)
+- [Appendix C: Casting the null pointer](chapters/app-c.md)
+- [Appendix D: Kernel configuration](chapters/app-d.md)
+- [Appendix E: Finding reliable Linux interface references](chapters/app-e.md)
+- [Appendix F: Original exercise guidance](chapters/app-f.md)

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="230" viewBox="0 0 680 230" role="img" aria-labelledby="title desc">
+  <title id="title">Descriptor aliases versus independent opens</title>
+  <desc id="desc">Two duplicated descriptors share open-file description A. A later open has description B. Both descriptions refer to one file; their offsets are independent.</desc>
+  <defs><marker id="tip" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 Z" fill="#314e74"/></marker></defs>
+  <rect width="680" height="230" fill="#f6fafe"/>
+  <g fill="#fff" stroke="#314e74" stroke-width="2">
+    <rect x="22" y="25" width="126" height="40" rx="8"/><rect x="22" y="82" width="126" height="40" rx="8"/>
+    <rect x="22" y="164" width="126" height="40" rx="8"/>
+    <rect x="225" y="44" width="240" height="51" rx="8"/><rect x="225" y="154" width="240" height="51" rx="8"/>
+    <rect x="545" y="99" width="112" height="50" rx="8"/>
+  </g>
+  <g stroke="#314e74" fill="none" stroke-width="2" marker-end="url(#tip)">
+    <path d="M148,45 L223,63"/><path d="M148,102 L223,78"/><path d="M148,184 L223,180"/>
+    <path d="M465,70 L543,111"/><path d="M465,179 L543,137"/>
+  </g>
+  <g fill="#132944" font-family="system-ui,sans-serif" font-size="14" text-anchor="middle">
+    <text x="85" y="50">fd 3: open</text><text x="85" y="107">fd 4: dup</text><text x="85" y="189">fd 5: new open</text>
+    <text x="345" y="67">Description A</text><text x="345" y="87">shared offset and status flags</text>
+    <text x="345" y="177">Description B</text><text x="345" y="197">independent offset and flags</text><text x="601" y="129">Same file</text>
+  </g>
+</svg>

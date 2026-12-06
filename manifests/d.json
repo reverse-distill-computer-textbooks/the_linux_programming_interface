@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Chapter 56: Sockets: introduction",
+    "file": "chapters/ch-56.md"
+  },
+  {
+    "title": "Chapter 57: Sockets: UNIX domain",
+    "file": "chapters/ch-57.md"
+  },
+  {
+    "title": "Chapter 58: Sockets: TCP/IP fundamentals",
+    "file": "chapters/ch-58.md"
+  },
+  {
+    "title": "Chapter 59: Sockets: internet domains",
+    "file": "chapters/ch-59.md"
+  },
+  {
+    "title": "Chapter 60: Sockets: server design",
+    "file": "chapters/ch-60.md"
+  },
+  {
+    "title": "Chapter 61: Sockets: advanced topics",
+    "file": "chapters/ch-61.md"
+  },
+  {
+    "title": "Chapter 62: Terminals",
+    "file": "chapters/ch-62.md"
+  },
+  {
+    "title": "Chapter 63: Alternative I/O models",
+    "file": "chapters/ch-63.md"
+  },
+  {
+    "title": "Chapter 64: Pseudoterminals",
+    "file": "chapters/ch-64.md"
+  },
+  {
+    "title": "Appendix A: Tracing system calls",
+    "file": "chapters/app-a.md"
+  },
+  {
+    "title": "Appendix B: Parsing command-line options",
+    "file": "chapters/app-b.md"
+  },
+  {
+    "title": "Appendix C: Casting the null pointer",
+    "file": "chapters/app-c.md"
+  },
+  {
+    "title": "Appendix D: Kernel configuration",
+    "file": "chapters/app-d.md"
+  },
+  {
+    "title": "Appendix E: Finding reliable Linux interface references",
+    "file": "chapters/app-e.md"
+  },
+  {
+    "title": "Appendix F: Original exercise guidance",
+    "file": "chapters/app-f.md"
+  }
+]
